@@ -8,6 +8,16 @@ Double-click a model, drag one onto the window, or open it with Ctrl+O.
 *Material/Solid, wireframe, grid, bones, animation picker and in-place
 root-motion lock. Full-quality video: [docs/demo.mp4](docs/demo.mp4).*
 
+## See your models right in the folder
+
+![GLB thumbnails in Windows Explorer](docs/explorer-thumbnails.png)
+
+The bundled `GLBThumbnail.dll` is a Windows Explorer thumbnail provider:
+`.glb` files show a rendered preview of the model in the folder instead
+of a generic cube icon. Run `install_thumbnail.bat` once (per-user, no
+admin), then refresh the thumbnail cache or restart Explorer for files
+that already have a cached icon.
+
 ## Download
 
 Grab `GLBViewer-windows-x64.zip` from the
