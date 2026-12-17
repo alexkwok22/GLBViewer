@@ -1,0 +1,8 @@
+dist/
+*.res
+*.lib
+*.obj
+test/models/
+test/shots/
+test/test_loader
+test/render_test
